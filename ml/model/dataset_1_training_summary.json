@@ -1,0 +1,145 @@
+{
+  "dataset": {
+    "name": "Loan Prediction Problem Dataset",
+    "kaggle_id": "altruistdelhite04/loan-prediction-problem-dataset",
+    "source_train_file": "D:\\LoanWise-AI\\LoanWise-AI\\data\\raw\\dataset_1\\train_u6lujuX_CVtuZ9i.csv",
+    "total_train_rows": 614,
+    "train_split_rows": 491,
+    "validation_split_rows": 123,
+    "excluded_identifier": "Loan_ID",
+    "target_column": "Loan_Status",
+    "features": [
+      "Gender",
+      "Married",
+      "Dependents",
+      "Education",
+      "Self_Employed",
+      "ApplicantIncome",
+      "CoapplicantIncome",
+      "LoanAmount",
+      "Loan_Amount_Term",
+      "Credit_History",
+      "Property_Area"
+    ],
+    "add_domain_features": false
+  },
+  "selection_policy": "Selected by highest 5-fold Stratified CV ROC-AUC on training split only (tie-break: CV F1, CV Accuracy).",
+  "best_model_key": "random_forest",
+  "best_model_display_name": "Random Forest",
+  "best_model_path": "D:\\LoanWise-AI\\LoanWise-AI\\ml\\model\\dataset_1_best_model.joblib",
+  "models": {
+    "logistic_regression": {
+      "display_name": "Logistic Regression",
+      "artifact_path": "D:\\LoanWise-AI\\LoanWise-AI\\ml\\model\\dataset_1_logistic_regression.joblib",
+      "best_params": {
+        "classifier__C": 0.1,
+        "classifier__class_weight": null
+      },
+      "cv_metrics": {
+        "roc_auc": 0.7323381196484371,
+        "roc_auc_std": 0.09391416223611748,
+        "f1": 0.8634592387163623,
+        "accuracy": 0.7860441146155432
+      },
+      "validation_metrics": {
+        "accuracy": 0.8536585365853658,
+        "precision": 0.8316831683168316,
+        "recall": 0.9882352941176471,
+        "f1": 0.9032258064516129,
+        "roc_auc": 0.8504643962848297
+      }
+    },
+    "decision_tree": {
+      "display_name": "Decision Tree",
+      "artifact_path": "D:\\LoanWise-AI\\LoanWise-AI\\ml\\model\\dataset_1_decision_tree.joblib",
+      "best_params": {
+        "classifier__class_weight": "balanced",
+        "classifier__max_depth": 5,
+        "classifier__min_samples_leaf": 3,
+        "classifier__min_samples_split": 10
+      },
+      "cv_metrics": {
+        "roc_auc": 0.700717144826154,
+        "roc_auc_std": 0.0613465326174882,
+        "f1": 0.7396455935379316,
+        "accuracy": 0.6640280354566069
+      },
+      "validation_metrics": {
+        "accuracy": 0.7886178861788617,
+        "precision": 0.8314606741573034,
+        "recall": 0.8705882352941177,
+        "f1": 0.8505747126436781,
+        "roc_auc": 0.7622291021671828
+      }
+    },
+    "random_forest": {
+      "display_name": "Random Forest",
+      "artifact_path": "D:\\LoanWise-AI\\LoanWise-AI\\ml\\model\\dataset_1_random_forest.joblib",
+      "best_params": {
+        "classifier__class_weight": null,
+        "classifier__max_depth": 7,
+        "classifier__min_samples_leaf": 2,
+        "classifier__n_estimators": 200
+      },
+      "cv_metrics": {
+        "roc_auc": 0.7623338242374466,
+        "roc_auc_std": 0.0751653897072647,
+        "f1": 0.8653443590724464,
+        "accuracy": 0.7921459492888066
+      },
+      "validation_metrics": {
+        "accuracy": 0.8373983739837398,
+        "precision": 0.8282828282828283,
+        "recall": 0.9647058823529412,
+        "f1": 0.8913043478260869,
+        "roc_auc": 0.806811145510836
+      }
+    },
+    "gradient_boosting": {
+      "display_name": "Gradient Boosting",
+      "artifact_path": "D:\\LoanWise-AI\\LoanWise-AI\\ml\\model\\dataset_1_gradient_boosting.joblib",
+      "best_params": {
+        "classifier__learning_rate": 0.1,
+        "classifier__max_depth": 3,
+        "classifier__n_estimators": 100
+      },
+      "cv_metrics": {
+        "roc_auc": 0.7542136093724924,
+        "roc_auc_std": 0.07410484396577262,
+        "f1": 0.8428934203478338,
+        "accuracy": 0.7657184085755515
+      },
+      "validation_metrics": {
+        "accuracy": 0.8048780487804879,
+        "precision": 0.8210526315789474,
+        "recall": 0.9176470588235294,
+        "f1": 0.8666666666666667,
+        "roc_auc": 0.755108359133127
+      }
+    },
+    "svm": {
+      "display_name": "Support Vector Machine (SVM)",
+      "artifact_path": "D:\\LoanWise-AI\\LoanWise-AI\\ml\\model\\dataset_1_svm.joblib",
+      "best_params": {
+        "classifier__estimator__C": 0.5,
+        "classifier__estimator__class_weight": "balanced",
+        "classifier__estimator__gamma": "scale",
+        "classifier__estimator__kernel": "rbf"
+      },
+      "cv_metrics": {
+        "roc_auc": 0.741724772720836,
+        "roc_auc_std": 0.06294826070348086,
+        "f1": 0.8456781606194947,
+        "accuracy": 0.7677179962894248
+      },
+      "validation_metrics": {
+        "accuracy": 0.8373983739837398,
+        "precision": 0.8421052631578947,
+        "recall": 0.9411764705882353,
+        "f1": 0.8888888888888888,
+        "roc_auc": 0.8074303405572756
+      }
+    }
+  },
+  "generated_at_utc": "2026-11-29T03:52:00.924344+00:00"
+}

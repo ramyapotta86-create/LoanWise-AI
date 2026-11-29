@@ -1,0 +1,825 @@
+{
+  "best_model_key": "random_forest",
+  "best_model_display_name": "Random Forest",
+  "selection_rationale": "Random Forest was selected because it achieved the highest 5-fold stratified CV ROC-AUC (0.7623 +/- 0.0752) on the training split without validation leakage, and achieved validation Accuracy=0.8374, F1=0.8913, and ROC-AUC=0.8068.",
+  "models": {
+    "logistic_regression": {
+      "display_name": "Logistic Regression",
+      "best_params": {
+        "classifier__C": 0.1,
+        "classifier__class_weight": null
+      },
+      "cv_metrics": {
+        "roc_auc": 0.7323381196484371,
+        "roc_auc_std": 0.09391416223611748,
+        "f1": 0.8634592387163623,
+        "accuracy": 0.7860441146155432
+      },
+      "validation_metrics": {
+        "accuracy": 0.8536585365853658,
+        "precision": 0.8316831683168316,
+        "recall": 0.9882352941176471,
+        "f1": 0.9032258064516129,
+        "roc_auc": 0.8504643962848297
+      },
+      "confusion_matrix": {
+        "tn": 21,
+        "fp": 17,
+        "fn": 1,
+        "tp": 84
+      },
+      "classification_report": {
+        "N (Rejected)": {
+          "precision": 0.9545454545454546,
+          "recall": 0.5526315789473685,
+          "f1-score": 0.7,
+          "support": 38.0
+        },
+        "Y (Approved)": {
+          "precision": 0.8316831683168316,
+          "recall": 0.9882352941176471,
+          "f1-score": 0.9032258064516129,
+          "support": 85.0
+        },
+        "accuracy": 0.8536585365853658,
+        "macro avg": {
+          "precision": 0.8931143114311431,
+          "recall": 0.7704334365325078,
+          "f1-score": 0.8016129032258064,
+          "support": 123.0
+        },
+        "weighted avg": {
+          "precision": 0.8696406225988452,
+          "recall": 0.8536585365853658,
+          "f1-score": 0.8404405979543665,
+          "support": 123.0
+        }
+      }
+    },
+    "decision_tree": {
+      "display_name": "Decision Tree",
+      "best_params": {
+        "classifier__class_weight": "balanced",
+        "classifier__max_depth": 5,
+        "classifier__min_samples_leaf": 3,
+        "classifier__min_samples_split": 10
+      },
+      "cv_metrics": {
+        "roc_auc": 0.700717144826154,
+        "roc_auc_std": 0.0613465326174882,
+        "f1": 0.7396455935379316,
+        "accuracy": 0.6640280354566069
+      },
+      "validation_metrics": {
+        "accuracy": 0.7886178861788617,
+        "precision": 0.8314606741573034,
+        "recall": 0.8705882352941177,
+        "f1": 0.8505747126436781,
+        "roc_auc": 0.7622291021671828
+      },
+      "confusion_matrix": {
+        "tn": 23,
+        "fp": 15,
+        "fn": 11,
+        "tp": 74
+      },
+      "classification_report": {
+        "N (Rejected)": {
+          "precision": 0.6764705882352942,
+          "recall": 0.6052631578947368,
+          "f1-score": 0.6388888888888888,
+          "support": 38.0
+        },
+        "Y (Approved)": {
+          "precision": 0.8314606741573034,
+          "recall": 0.8705882352941177,
+          "f1-score": 0.8505747126436781,
+          "support": 85.0
+        },
+        "accuracy": 0.7886178861788617,
+        "macro avg": {
+          "precision": 0.7539656311962988,
+          "recall": 0.7379256965944272,
+          "f1-score": 0.7447318007662835,
+          "support": 123.0
+        },
+        "weighted avg": {
+          "precision": 0.7835775581813981,
+          "recall": 0.7886178861788617,
+          "f1-score": 0.7851758402641498,
+          "support": 123.0
+        }
+      }
+    },
+    "random_forest": {
+      "display_name": "Random Forest",
+      "best_params": {
+        "classifier__class_weight": null,
+        "classifier__max_depth": 7,
+        "classifier__min_samples_leaf": 2,
+        "classifier__n_estimators": 200
+      },
+      "cv_metrics": {
+        "roc_auc": 0.7623338242374466,
+        "roc_auc_std": 0.0751653897072647,
+        "f1": 0.8653443590724464,
+        "accuracy": 0.7921459492888066
+      },
+      "validation_metrics": {
+        "accuracy": 0.8373983739837398,
+        "precision": 0.8282828282828283,
+        "recall": 0.9647058823529412,
+        "f1": 0.8913043478260869,
+        "roc_auc": 0.806811145510836
+      },
+      "confusion_matrix": {
+        "tn": 21,
+        "fp": 17,
+        "fn": 3,
+        "tp": 82
+      },
+      "classification_report": {
+        "N (Rejected)": {
+          "precision": 0.875,
+          "recall": 0.5526315789473685,
+          "f1-score": 0.6774193548387096,
+          "support": 38.0
+        },
+        "Y (Approved)": {
+          "precision": 0.8282828282828283,
+          "recall": 0.9647058823529412,
+          "f1-score": 0.8913043478260869,
+          "support": 85.0
+        },
+        "accuracy": 0.8373983739837398,
+        "macro avg": {
+          "precision": 0.8516414141414141,
+          "recall": 0.7586687306501548,
+          "f1-score": 0.7843618513323982,
+          "support": 123.0
+        },
+        "weighted avg": {
+          "precision": 0.8427157756426049,
+          "recall": 0.8373983739837398,
+          "f1-score": 0.8252260573096614,
+          "support": 123.0
+        }
+      }
+    },
+    "gradient_boosting": {
+      "display_name": "Gradient Boosting",
+      "best_params": {
+        "classifier__learning_rate": 0.1,
+        "classifier__max_depth": 3,
+        "classifier__n_estimators": 100
+      },
+      "cv_metrics": {
+        "roc_auc": 0.7542136093724924,
+        "roc_auc_std": 0.07410484396577262,
+        "f1": 0.8428934203478338,
+        "accuracy": 0.7657184085755515
+      },
+      "validation_metrics": {
+        "accuracy": 0.8048780487804879,
+        "precision": 0.8210526315789474,
+        "recall": 0.9176470588235294,
+        "f1": 0.8666666666666667,
+        "roc_auc": 0.755108359133127
+      },
+      "confusion_matrix": {
+        "tn": 21,
+        "fp": 17,
+        "fn": 7,
+        "tp": 78
+      },
+      "classification_report": {
+        "N (Rejected)": {
+          "precision": 0.75,
+          "recall": 0.5526315789473685,
+          "f1-score": 0.6363636363636364,
+          "support": 38.0
+        },
+        "Y (Approved)": {
+          "precision": 0.8210526315789474,
+          "recall": 0.9176470588235294,
+          "f1-score": 0.8666666666666667,
+          "support": 85.0
+        },
+        "accuracy": 0.8048780487804879,
+        "macro avg": {
+          "precision": 0.7855263157894736,
+          "recall": 0.7351393188854489,
+          "f1-score": 0.7515151515151515,
+          "support": 123.0
+        },
+        "weighted avg": {
+          "precision": 0.7991014120667522,
+          "recall": 0.8048780487804879,
+          "f1-score": 0.7955161369795516,
+          "support": 123.0
+        }
+      }
+    },
+    "svm": {
+      "display_name": "Support Vector Machine (SVM)",
+      "best_params": {
+        "classifier__estimator__C": 0.5,
+        "classifier__estimator__class_weight": "balanced",
+        "classifier__estimator__gamma": "scale",
+        "classifier__estimator__kernel": "rbf"
+      },
+      "cv_metrics": {
+        "roc_auc": 0.741724772720836,
+        "roc_auc_std": 0.06294826070348086,
+        "f1": 0.8456781606194947,
+        "accuracy": 0.7677179962894248
+      },
+      "validation_metrics": {
+        "accuracy": 0.8373983739837398,
+        "precision": 0.8421052631578947,
+        "recall": 0.9411764705882353,
+        "f1": 0.8888888888888888,
+        "roc_auc": 0.8074303405572756
+      },
+      "confusion_matrix": {
+        "tn": 23,
+        "fp": 15,
+        "fn": 5,
+        "tp": 80
+      },
+      "classification_report": {
+        "N (Rejected)": {
+          "precision": 0.8214285714285714,
+          "recall": 0.6052631578947368,
+          "f1-score": 0.696969696969697,
+          "support": 38.0
+        },
+        "Y (Approved)": {
+          "precision": 0.8421052631578947,
+          "recall": 0.9411764705882353,
+          "f1-score": 0.8888888888888888,
+          "support": 85.0
+        },
+        "accuracy": 0.8373983739837398,
+        "macro avg": {
+          "precision": 0.831766917293233,
+          "recall": 0.7732198142414861,
+          "f1-score": 0.7929292929292929,
+          "support": 123.0
+        },
+        "weighted avg": {
+          "precision": 0.8357173421358274,
+          "recall": 0.8373983739837398,
+          "f1-score": 0.8295967808162931,
+          "support": 123.0
+        }
+      }
+    }
+  },
+  "explainability": {
+    "explainer_type": "TreeExplainer",
+    "base_value": 0.6839816700610998,
+    "global_importance_by_original_feature": {
+      "Credit_History": 0.12687718785005903,
+      "Property_Area": 0.05139957867278884,
+      "LoanAmount": 0.02292787003970421,
+      "Dependents": 0.01881936528894481,
+      "ApplicantIncome": 0.018685957308683977,
+      "Married": 0.01834474985385666,
+      "Education": 0.01781536438706874,
+      "CoapplicantIncome": 0.017177696506131043,
+      "Loan_Amount_Term": 0.006714874447106835,
+      "Gender": 0.0037252429553071135,
+      "Self_Employed": 0.0034173147359516623
+    },
+    "global_importance_by_transformed_feature": {
+      "Credit_History": 0.12687718785005903,
+      "Property_Area_Semiurban": 0.029045844633074927,
+      "LoanAmount": 0.02292787003970421,
+      "ApplicantIncome": 0.018685957308683977,
+      "CoapplicantIncome": 0.017177696506131043,
+      "Property_Area_Rural": 0.015130074080609143,
+      "Married_Yes": 0.010387751293011345,
+      "Education_Graduate": 0.009893636708576221,
+      "Married_No": 0.007956998560845316,
+      "Education_Not Graduate": 0.007921727678492517,
+      "Property_Area_Urban": 0.00722365995910477,
+      "Dependents_2": 0.006809602589568821,
+      "Loan_Amount_Term": 0.006714874447106835,
+      "Dependents_1": 0.005572130823818606,
+      "Dependents_0": 0.004448603375445479,
+      "Dependents_3+": 0.001989028500111904,
+      "Gender_Female": 0.001930259979093692,
+      "Gender_Male": 0.0017949829762134216,
+      "Self_Employed_No": 0.0017386768271374234,
+      "Self_Employed_Yes": 0.001678637908814239
+    },
+    "sample_individual_explanation": {
+      "explainer_type": "TreeExplainer",
+      "predicted_class": 0,
+      "predicted_label": "N",
+      "approval_probability": 0.16270239603344985,
+      "base_value": 0.6839816700610998,
+      "positive_contributions": [
+        {
+          "feature": "Property_Area_Urban",
+          "transformed_value": 0.0,
+          "shap_value": 0.004796479804104297,
+          "direction": "positive"
+        },
+        {
+          "feature": "Education_Not Graduate",
+          "transformed_value": 0.0,
+          "shap_value": 0.004393218622885943,
+          "direction": "positive"
+        },
+        {
+          "feature": "Education_Graduate",
+          "transformed_value": 1.0,
+          "shap_value": 0.003976546907876906,
+          "direction": "positive"
+        },
+        {
+          "feature": "LoanAmount",
+          "transformed_value": 118.0,
+          "shap_value": 0.003595440149859594,
+          "direction": "positive"
+        },
+        {
+          "feature": "Dependents_1",
+          "transformed_value": 0.0,
+          "shap_value": 0.0009626294176487479,
+          "direction": "positive"
+        }
+      ],
+      "negative_contributions": [
+        {
+          "feature": "Credit_History",
+          "transformed_value": 0.0,
+          "shap_value": -0.42084755629970866,
+          "direction": "negative"
+        },
+        {
+          "feature": "Property_Area_Semiurban",
+          "transformed_value": 0.0,
+          "shap_value": -0.02776021053127518,
+          "direction": "negative"
+        },
+        {
+          "feature": "Property_Area_Rural",
+          "transformed_value": 1.0,
+          "shap_value": -0.025130299537335303,
+          "direction": "negative"
+        },
+        {
+          "feature": "ApplicantIncome",
+          "transformed_value": 6277.0,
+          "shap_value": -0.02057478253329728,
+          "direction": "negative"
+        },
+        {
+          "feature": "CoapplicantIncome",
+          "transformed_value": 0.0,
+          "shap_value": -0.014737322692408959,
+          "direction": "negative"
+        },
+        {
+          "feature": "Married_Yes",
+          "transformed_value": 0.0,
+          "shap_value": -0.006273207190618307,
+          "direction": "negative"
+        },
+        {
+          "feature": "Dependents_0",
+          "transformed_value": 1.0,
+          "shap_value": -0.005830755322317126,
+          "direction": "negative"
+        },
+        {
+          "feature": "Dependents_2",
+          "transformed_value": 0.0,
+          "shap_value": -0.005263844969753487,
+          "direction": "negative"
+        },
+        {
+          "feature": "Dependents_3+",
+          "transformed_value": 0.0,
+          "shap_value": -0.0038014863578279693,
+          "direction": "negative"
+        },
+        {
+          "feature": "Gender_Female",
+          "transformed_value": 0.0,
+          "shap_value": -0.0034342269794310288,
+          "direction": "negative"
+        },
+        {
+          "feature": "Married_No",
+          "transformed_value": 1.0,
+          "shap_value": -0.0031952420732427474,
+          "direction": "negative"
+        },
+        {
+          "feature": "Gender_Male",
+          "transformed_value": 1.0,
+          "shap_value": -0.0009216519630871044,
+          "direction": "negative"
+        },
+        {
+          "feature": "Loan_Amount_Term",
+          "transformed_value": 360.0,
+          "shap_value": -0.0009071727204691694,
+          "direction": "negative"
+        },
+        {
+          "feature": "Self_Employed_Yes",
+          "transformed_value": 0.0,
+          "shap_value": -0.00022093785707085986,
+          "direction": "negative"
+        },
+        {
+          "feature": "Self_Employed_No",
+          "transformed_value": 1.0,
+          "shap_value": -0.00010489190218318646,
+          "direction": "negative"
+        }
+      ],
+      "all_contributions": [
+        {
+          "feature": "Credit_History",
+          "transformed_value": 0.0,
+          "shap_value": -0.42084755629970866,
+          "direction": "negative"
+        },
+        {
+          "feature": "Property_Area_Semiurban",
+          "transformed_value": 0.0,
+          "shap_value": -0.02776021053127518,
+          "direction": "negative"
+        },
+        {
+          "feature": "Property_Area_Rural",
+          "transformed_value": 1.0,
+          "shap_value": -0.025130299537335303,
+          "direction": "negative"
+        },
+        {
+          "feature": "ApplicantIncome",
+          "transformed_value": 6277.0,
+          "shap_value": -0.02057478253329728,
+          "direction": "negative"
+        },
+        {
+          "feature": "CoapplicantIncome",
+          "transformed_value": 0.0,
+          "shap_value": -0.014737322692408959,
+          "direction": "negative"
+        },
+        {
+          "feature": "Married_Yes",
+          "transformed_value": 0.0,
+          "shap_value": -0.006273207190618307,
+          "direction": "negative"
+        },
+        {
+          "feature": "Dependents_0",
+          "transformed_value": 1.0,
+          "shap_value": -0.005830755322317126,
+          "direction": "negative"
+        },
+        {
+          "feature": "Dependents_2",
+          "transformed_value": 0.0,
+          "shap_value": -0.005263844969753487,
+          "direction": "negative"
+        },
+        {
+          "feature": "Property_Area_Urban",
+          "transformed_value": 0.0,
+          "shap_value": 0.004796479804104297,
+          "direction": "positive"
+        },
+        {
+          "feature": "Education_Not Graduate",
+          "transformed_value": 0.0,
+          "shap_value": 0.004393218622885943,
+          "direction": "positive"
+        },
+        {
+          "feature": "Education_Graduate",
+          "transformed_value": 1.0,
+          "shap_value": 0.003976546907876906,
+          "direction": "positive"
+        },
+        {
+          "feature": "Dependents_3+",
+          "transformed_value": 0.0,
+          "shap_value": -0.0038014863578279693,
+          "direction": "negative"
+        },
+        {
+          "feature": "LoanAmount",
+          "transformed_value": 118.0,
+          "shap_value": 0.003595440149859594,
+          "direction": "positive"
+        },
+        {
+          "feature": "Gender_Female",
+          "transformed_value": 0.0,
+          "shap_value": -0.0034342269794310288,
+          "direction": "negative"
+        },
+        {
+          "feature": "Married_No",
+          "transformed_value": 1.0,
+          "shap_value": -0.0031952420732427474,
+          "direction": "negative"
+        },
+        {
+          "feature": "Dependents_1",
+          "transformed_value": 0.0,
+          "shap_value": 0.0009626294176487479,
+          "direction": "positive"
+        },
+        {
+          "feature": "Gender_Male",
+          "transformed_value": 1.0,
+          "shap_value": -0.0009216519630871044,
+          "direction": "negative"
+        },
+        {
+          "feature": "Loan_Amount_Term",
+          "transformed_value": 360.0,
+          "shap_value": -0.0009071727204691694,
+          "direction": "negative"
+        },
+        {
+          "feature": "Self_Employed_Yes",
+          "transformed_value": 0.0,
+          "shap_value": -0.00022093785707085986,
+          "direction": "negative"
+        },
+        {
+          "feature": "Self_Employed_No",
+          "transformed_value": 1.0,
+          "shap_value": -0.00010489190218318646,
+          "direction": "negative"
+        }
+      ],
+      "disclaimer": "SHAP attributions explain how features contributed to this model's output; they do not establish causal relationships or guarantee fairness."
+    },
+    "artifacts": {
+      "summary_plot": "D:\\LoanWise-AI\\LoanWise-AI\\ml\\model\\dataset_1_shap_summary.png",
+      "bar_plot": "D:\\LoanWise-AI\\LoanWise-AI\\ml\\model\\dataset_1_shap_bar.png",
+      "individual_sample_plot": "D:\\LoanWise-AI\\LoanWise-AI\\ml\\model\\dataset_1_shap_individual_sample.png"
+    }
+  },
+  "fairness_analysis": {
+    "evaluated_split": "held_out_validation",
+    "validation_rows": 123,
+    "attributes": {
+      "Gender": {
+        "groups": {
+          "Female": {
+            "count": 25,
+            "actual_approval_rate": 0.56,
+            "predicted_approval_rate": 0.72,
+            "accuracy": 0.84,
+            "tpr": 1.0,
+            "fpr": 0.36363636363636365,
+            "fnr": 0.0
+          },
+          "Male": {
+            "count": 96,
+            "actual_approval_rate": 0.7291666666666666,
+            "predicted_approval_rate": 0.8229166666666666,
+            "accuracy": 0.84375,
+            "tpr": 0.9571428571428572,
+            "fpr": 0.46153846153846156,
+            "fnr": 0.04285714285714286
+          },
+          "Missing": {
+            "count": 2,
+            "actual_approval_rate": 0.5,
+            "predicted_approval_rate": 1.0,
+            "accuracy": 0.5,
+            "tpr": 1.0,
+            "fpr": 1.0,
+            "fnr": 0.0
+          }
+        },
+        "disparity_summary": {
+          "min_group_size_threshold": 5,
+          "demographic_parity_difference": 0.10291666666666666,
+          "equal_opportunity_tpr_difference": 0.042857142857142816,
+          "fpr_difference": 0.09790209790209792,
+          "fnr_difference": 0.04285714285714286
+        }
+      },
+      "Married": {
+        "groups": {
+          "No": {
+            "count": 44,
+            "actual_approval_rate": 0.5681818181818182,
+            "predicted_approval_rate": 0.6818181818181818,
+            "accuracy": 0.75,
+            "tpr": 0.88,
+            "fpr": 0.42105263157894735,
+            "fnr": 0.12
+          },
+          "Yes": {
+            "count": 79,
+            "actual_approval_rate": 0.759493670886076,
+            "predicted_approval_rate": 0.8734177215189873,
+            "accuracy": 0.8860759493670886,
+            "tpr": 1.0,
+            "fpr": 0.47368421052631576,
+            "fnr": 0.0
+          }
+        },
+        "disparity_summary": {
+          "min_group_size_threshold": 5,
+          "demographic_parity_difference": 0.19159953970080557,
+          "equal_opportunity_tpr_difference": 0.12,
+          "fpr_difference": 0.05263157894736842,
+          "fnr_difference": 0.12
+        }
+      },
+      "Dependents": {
+        "groups": {
+          "0": {
+            "count": 69,
+            "actual_approval_rate": 0.7391304347826086,
+            "predicted_approval_rate": 0.8405797101449275,
+            "accuracy": 0.8115942028985508,
+            "tpr": 0.9411764705882353,
+            "fpr": 0.5555555555555556,
+            "fnr": 0.058823529411764705
+          },
+          "1": {
+            "count": 17,
+            "actual_approval_rate": 0.5882352941176471,
+            "predicted_approval_rate": 0.7647058823529411,
+            "accuracy": 0.8235294117647058,
+            "tpr": 1.0,
+            "fpr": 0.42857142857142855,
+            "fnr": 0.0
+          },
+          "2": {
+            "count": 18,
+            "actual_approval_rate": 0.7777777777777778,
+            "predicted_approval_rate": 0.8888888888888888,
+            "accuracy": 0.8888888888888888,
+            "tpr": 1.0,
+            "fpr": 0.5,
+            "fnr": 0.0
+          },
+          "3+": {
+            "count": 12,
+            "actual_approval_rate": 0.5833333333333334,
+            "predicted_approval_rate": 0.75,
+            "accuracy": 0.8333333333333334,
+            "tpr": 1.0,
+            "fpr": 0.4,
+            "fnr": 0.0
+          },
+          "Missing": {
+            "count": 7,
+            "actual_approval_rate": 0.42857142857142855,
+            "predicted_approval_rate": 0.42857142857142855,
+            "accuracy": 1.0,
+            "tpr": 1.0,
+            "fpr": 0.0,
+            "fnr": 0.0
+          }
+        },
+        "disparity_summary": {
+          "min_group_size_threshold": 5,
+          "demographic_parity_difference": 0.4603174603174603,
+          "equal_opportunity_tpr_difference": 0.05882352941176472,
+          "fpr_difference": 0.5555555555555556,
+          "fnr_difference": 0.058823529411764705
+        }
+      },
+      "Education": {
+        "groups": {
+          "Graduate": {
+            "count": 100,
+            "actual_approval_rate": 0.71,
+            "predicted_approval_rate": 0.84,
+            "accuracy": 0.85,
+            "tpr": 0.9859154929577465,
+            "fpr": 0.4827586206896552,
+            "fnr": 0.014084507042253521
+          },
+          "Not Graduate": {
+            "count": 23,
+            "actual_approval_rate": 0.6086956521739131,
+            "predicted_approval_rate": 0.6521739130434783,
+            "accuracy": 0.782608695652174,
+            "tpr": 0.8571428571428571,
+            "fpr": 0.3333333333333333,
+            "fnr": 0.14285714285714285
+          }
+        },
+        "disparity_summary": {
+          "min_group_size_threshold": 5,
+          "demographic_parity_difference": 0.1878260869565217,
+          "equal_opportunity_tpr_difference": 0.1287726358148894,
+          "fpr_difference": 0.14942528735632188,
+          "fnr_difference": 0.12877263581488932
+        }
+      },
+      "Self_Employed": {
+        "groups": {
+          "Missing": {
+            "count": 5,
+            "actual_approval_rate": 0.8,
+            "predicted_approval_rate": 1.0,
+            "accuracy": 0.8,
+            "tpr": 1.0,
+            "fpr": 1.0,
+            "fnr": 0.0
+          },
+          "No": {
+            "count": 102,
+            "actual_approval_rate": 0.6764705882352942,
+            "predicted_approval_rate": 0.803921568627451,
+            "accuracy": 0.8137254901960784,
+            "tpr": 0.9565217391304348,
+            "fpr": 0.48484848484848486,
+            "fnr": 0.043478260869565216
+          },
+          "Yes": {
+            "count": 16,
+            "actual_approval_rate": 0.75,
+            "predicted_approval_rate": 0.75,
+            "accuracy": 1.0,
+            "tpr": 1.0,
+            "fpr": 0.0,
+            "fnr": 0.0
+          }
+        },
+        "disparity_summary": {
+          "min_group_size_threshold": 5,
+          "demographic_parity_difference": 0.25,
+          "equal_opportunity_tpr_difference": 0.04347826086956519,
+          "fpr_difference": 1.0,
+          "fnr_difference": 0.043478260869565216
+        }
+      },
+      "Property_Area": {
+        "groups": {
+          "Rural": {
+            "count": 34,
+            "actual_approval_rate": 0.6470588235294118,
+            "predicted_approval_rate": 0.8823529411764706,
+            "accuracy": 0.6470588235294118,
+            "tpr": 0.9090909090909091,
+            "fpr": 0.8333333333333334,
+            "fnr": 0.09090909090909091
+          },
+          "Semiurban": {
+            "count": 49,
+            "actual_approval_rate": 0.7346938775510204,
+            "predicted_approval_rate": 0.7755102040816326,
+            "accuracy": 0.9591836734693877,
+            "tpr": 1.0,
+            "fpr": 0.15384615384615385,
+            "fnr": 0.0
+          },
+          "Urban": {
+            "count": 40,
+            "actual_approval_rate": 0.675,
+            "predicted_approval_rate": 0.775,
+            "accuracy": 0.85,
+            "tpr": 0.9629629629629629,
+            "fpr": 0.38461538461538464,
+            "fnr": 0.037037037037037035
+          }
+        },
+        "disparity_summary": {
+          "min_group_size_threshold": 5,
+          "demographic_parity_difference": 0.10735294117647054,
+          "equal_opportunity_tpr_difference": 0.09090909090909094,
+          "fpr_difference": 0.6794871794871795,
+          "fnr_difference": 0.09090909090909091
+        }
+      }
+    },
+    "limitations": [
+      "Small sample size: Dataset 1 training set has 614 rows (491 train / 123 held-out validation).",
+      "Class imbalance: 68.73% approved (Y) vs 31.27% rejected (N) in the full training set.",
+      "Demographic skew: Male applicants represent ~80% of known Gender entries, resulting in small Female subgroup counts during validation.",
+      "Missingness: Credit_History (50 missing in train) and Self_Employed (32 missing in train) require imputation, which can introduce uncertainty for applicants with missing records.",
+      "SHAP interpretations reflect statistical associations in historical lending data and do not prove causation or absence of bias."
+    ],
+    "artifact": "D:\\LoanWise-AI\\LoanWise-AI\\ml\\model\\dataset_1_fairness_metrics.png"
+  },
+  "evaluation_artifacts": {
+    "model_comparison_plot": "D:\\LoanWise-AI\\LoanWise-AI\\ml\\model\\dataset_1_model_comparison.png",
+    "roc_curves_plot": "D:\\LoanWise-AI\\LoanWise-AI\\ml\\model\\dataset_1_roc_curves.png",
+    "confusion_matrix_plot": "D:\\LoanWise-AI\\LoanWise-AI\\ml\\model\\dataset_1_confusion_matrix.png"
+  },
+  "generated_at_utc": "2026-11-29T03:52:08.196064+00:00"
+}

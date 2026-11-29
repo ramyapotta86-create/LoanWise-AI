@@ -1,0 +1,38 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 688 >>
+stream
+BT /F1 16 Tf 50 750 Td (LoanWise-AI Project Report) Tj ET
+BT /F1 11 Tf 50 720 Td (Primary Dataset: altruistdelhite04/loan-prediction-problem-dataset \(v1\)) Tj ET
+BT /F1 11 Tf 50 702 Td (Train File: data/raw/dataset_1/train_u6lujuX_CVtuZ9i.csv \(614 rows x 13 cols\)) Tj ET
+BT /F1 11 Tf 50 684 Td (Test File:  data/raw/dataset_1/test_Y3wMUE5_7gLdaTN.csv \(367 rows x 12 cols\)) Tj ET
+BT /F1 11 Tf 50 666 Td (Target Distribution \(Train\): Y = 422 \(68.73%\), N = 192 \(31.27%\)) Tj ET
+BT /F1 11 Tf 50 648 Td (Duplicates: 0 in train, 0 in test. Test split contains no Loan_Status column.) Tj ET
+BT /F1 11 Tf 50 630 Td (Project structure aligned with LoanWise-AI target architecture.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000980 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1050
+%%EOF

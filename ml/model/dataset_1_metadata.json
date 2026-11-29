@@ -1,0 +1,47 @@
+{
+  "dataset_id": "altruistdelhite04/loan-prediction-problem-dataset",
+  "dataset_version": "1",
+  "best_model_key": "random_forest",
+  "best_model_display_name": "Random Forest",
+  "best_model_artifact": "D:\\LoanWise-AI\\LoanWise-AI\\ml\\model\\dataset_1_best_model.joblib",
+  "required_input_features": [
+    "Gender",
+    "Married",
+    "Dependents",
+    "Education",
+    "Self_Employed",
+    "ApplicantIncome",
+    "CoapplicantIncome",
+    "LoanAmount",
+    "Loan_Amount_Term",
+    "Credit_History",
+    "Property_Area"
+  ],
+  "excluded_identifier": "Loan_ID",
+  "target_column": "Loan_Status",
+  "target_mapping": {
+    "N": 0,
+    "Y": 1
+  },
+  "validation_metrics": {
+    "accuracy": 0.8373983739837398,
+    "precision": 0.8282828282828283,
+    "recall": 0.9647058823529412,
+    "f1": 0.8913043478260869,
+    "roc_auc": 0.806811145510836
+  },
+  "cv_metrics": {
+    "roc_auc": 0.7623338242374466,
+    "roc_auc_std": 0.0751653897072647,
+    "f1": 0.8653443590724464,
+    "accuracy": 0.7921459492888066
+  },
+  "top_shap_features": [
+    "Credit_History",
+    "Property_Area",
+    "LoanAmount",
+    "Dependents",
+    "ApplicantIncome"
+  ],
+  "generated_at_utc": "2026-11-29T03:52:08.196064+00:00"
+}
